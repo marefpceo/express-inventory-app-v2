@@ -28,7 +28,7 @@ async function getCategoryList(category) {
   return rows;
 }
 
-//Returns list of subcategories assigned to specific category
+// Returns list of subcategories assigned to specific category
 async function getAssignedSubcategories(categoryId) {
   const { rows } = await pool.query(`
     SELECT * FROM subcategories
