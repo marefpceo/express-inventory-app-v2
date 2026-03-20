@@ -16,17 +16,15 @@ Express Inventory App is from the The Odin Project course's NodeJS Module, Proje
 [Click here for live demo](https://highfalutin-cat-avenue.glitch.me)
 
 #### Local Install
-* Clone this repository [here](https://github.com/marefpceo/express-inventory-app)
+* Clone this repository [here](https://github.com/marefpceo/express-inventory-app-v2)
 * The main branch will be the most stable branch at any given time, so ensure you are working from it
-
-  > *Deployment branches are specific to a deployment and based on the platform being deployed to (ie. main branch uses node version lts, glitch_deployment_branch uses node v16.14.2)*
 
 * Run `npm install` to install all dependencies
 * Create an ***.env*** file in the project's root directory and add project variables
 
-  >`POSTGRESQL_URI` and `ADMIN_PASSWORD` are the only two variables currently used. Use this file to adjust or add more variables if needed.
+  >`DATABASE_URL` and `ADMIN_PASSWORD` are the only two variables currently used. Use this file to adjust or add more variables if needed.
   >
-  >* `POSTGRESQL_URI` stores database connection.
+  >* `DATABASE_URL` stores database connection.
   >* `ADMIN_PASSWORD` stores password for deleting items, categories and subcategories
 
 ### Usage
